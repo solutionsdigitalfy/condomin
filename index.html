@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terrazas de la Sierra · Gestión</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo">TS</div>
+    <div><b>Terrazas de la Sierra</b><span>Sistema de Gestión · Prototipo Etapa 1</span></div>
+  </div>
+  <nav>
+    <a href="#panel" data-view="panel">Panel</a>
+    <a href="#unidades" data-view="unidades">Unidades</a>
+    <a href="#cobranza" data-view="cobranza">Cobranza</a>
+    <a href="#gastos" data-view="gastos">Gastos</a>
+    <a href="#config" data-view="config" class="admin-only">Configuración</a>
+    <a href="#caso" data-view="caso" class="nav-caso">▶ Caso demo</a>
+  </nav>
+  <label class="rol">Ver como
+    <select id="rol">
+      <option value="admin">Administración</option>
+      <option value="junta">Junta (solo lectura)</option>
+      <option value="prop">Propietario (vista previa)</option>
+    </select>
+  </label>
+</header>
+<div class="demo-note">Prototipo de demostración: los gastos de enero a octubre vienen del informe de gestión 2026; las unidades, propietarios y pagos son datos de ejemplo.</div>
+<main id="main"></main>
+<div id="casoBar" class="casobar" aria-live="polite"></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/seed.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
